@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Salman Scorpio | Services</title>
+
+<!-- BOOTSTRAP 5 -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<!-- FONTS -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<!-- PLUGIN CSS -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"> <!-- WOW -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css"> <!-- AOS -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.css"> <!-- Slick -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css"> <!-- Owl -->
+<link rel="stylesheet" href="plugins/swiper/swiper-bundle.min.css"> <!-- Swiper -->
+<link rel="stylesheet" href="plugins/lightbox/lightbox.css"> <!-- Lightbox -->
+<link rel="stylesheet" href="plugins/datatables/datatables.min.css"> <!-- DataTable -->
+
+<!-- CUSTOM CSS -->
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body class="services">
+
+<!-- PRELOADER -->
+<div id="preloader">Loading...</div>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-primary fixed-top">
+  <div class="container">
+    <a class="navbar-brand" href="#">Salman Scorpio</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+        <li class="nav-item"><a href="about.html" class="nav-link">About</a></li>
+        <li class="nav-item"><a href="services.html" class="nav-link active">Services</a></li>
+        <li class="nav-item"><a href="portfolio.html" class="nav-link">Portfolio</a></li>
+        <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO SECTION -->
+<section class="hero text-center parallax" style="background-image:url('images/bg-parallax.png'); height:60vh;">
+  <h1 class="animate__animated animate__fadeInDown wow">My Services</h1>
+  <p data-aos="fade-up" data-aos-duration="1500">High-quality services for clients worldwide</p>
+</section>
+
+<!-- SERVICES CARDS WITH SWIPER -->
+<section class="container my-5">
+  <h2 class="text-center mb-4">What I Offer</h2>
+  <div class="swiper services-swiper">
+    <div class="swiper-wrapper">
+      <div class="swiper-slide" data-aos="fade-up"><div class="service-card">Web Development</div></div>
+      <div class="swiper-slide" data-aos="fade-up" data-aos-delay="100"><div class="service-card">UI/UX Design</div></div>
+      <div class="swiper-slide" data-aos="fade-up" data-aos-delay="200"><div class="service-card">SEO Optimization</div></div>
+      <div class="swiper-slide" data-aos="fade-up" data-aos-delay="300"><div class="service-card">E-commerce Solutions</div></div>
+      <div class="swiper-slide" data-aos="fade-up" data-aos-delay="400"><div class="service-card">Web Application</div></div>
+    </div>
+    <!-- Navigation -->
+    <div class="swiper-button-next"></div>
+    <div class="swiper-button-prev"></div>
+    <div class="swiper-pagination"></div>
+  </div>
+</section>
+
+<!-- FEATURED PROJECTS TABLE (DataTable) -->
+<section class="container my-5">
+  <h2 class="text-center mb-4">Projects Overview</h2>
+  <table id="projectsTable" class="table table-striped table-bordered">
+    <thead>
+      <tr>
+        <th>Project Name</th>
+        <th>Type</th>
+        <th>Year</th>
+        <th>Client</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td>Portfolio Website</td><td>Web Development</td><td>2026</td><td>Self</td></tr>
+      <tr><td>E-commerce Store</td><td>E-commerce</td><td>2025</td><td>Client A</td></tr>
+      <tr><td>Landing Page</td><td>UI/UX</td><td>2024</td><td>Client B</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<!-- PARALLAX BANNER -->
+<section class="parallax my-5" style="height:300px; background-image:url('images/services-parallax.png');"></section>
+
+<!-- FOOTER -->
+<footer class="text-center py-4 text-white bg-primary">
+  &copy; 2026 Salman Scorpio
+</footer>
+
+<!-- JS -->
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/wow/1.1.2/wow.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"></script>
+<script src="plugins/swiper/swiper-bundle.min.js"></script>
+<script src="plugins/lightbox/lightbox.js"></script>
+<script src="plugins/datatables/datatables.min.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>

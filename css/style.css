@@ -1,0 +1,174 @@
+/* ===== GLOBAL ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background-color: #0d0d0d; /* Default dark base */
+  color: #fff;
+  overflow-x: hidden;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* ===== PRELOADER ===== */
+#preloader {
+  position: fixed;
+  width: 100%;
+  height: 100%;
+  background: #0d0d0d;
+  color: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 1.5rem;
+  z-index: 9999;
+}
+
+/* ===== NAVBAR ===== */
+.navbar {
+  transition: all 0.3s ease;
+}
+.navbar .nav-link.active {
+  color: #f5a623 !important;
+  font-weight: 600;
+}
+
+/* ===== HERO SECTION ===== */
+.hero {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  min-height: 70vh;
+  background-size: cover;
+  background-attachment: fixed;
+  position: relative;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  margin-bottom: 0.5rem;
+}
+
+.hero p {
+  font-size: 1.2rem;
+}
+
+/* ===== CURVED TEXT ===== */
+svg textPath {
+  font-weight: 500;
+}
+
+/* ===== BUTTONS ===== */
+.btn-gradient {
+  padding: 0.7rem 1.8rem;
+  font-weight: 600;
+  background: linear-gradient(135deg, #f5a623, #ff6b6b);
+  border: none;
+  color: #fff;
+  border-radius: 50px;
+  transition: all 0.4s ease;
+}
+.btn-gradient:hover {
+  transform: scale(1.05);
+  box-shadow: 0 5px 15px rgba(255,107,107,0.5);
+}
+
+/* ===== COUNTER ===== */
+.counter {
+  font-size: 3rem;
+  font-weight: 700;
+}
+
+/* ===== SLIDERS ===== */
+.slick-slider .testimonial-box,
+.owl-carousel .item,
+.swiper-slide {
+  background: rgba(255,255,255,0.05);
+  padding: 2rem;
+  margin: 1rem;
+  border-radius: 15px;
+  text-align: center;
+  font-weight: 500;
+  color: #fff;
+}
+
+/* ===== PARALLAX ===== */
+.parallax {
+  background-size: cover;
+  background-attachment: fixed;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+/* ===== CONTACT FORM ===== */
+form input, form textarea {
+  background: rgba(255,255,255,0.05);
+  border: 1px solid #444;
+  color: #fff;
+  border-radius: 8px;
+  padding: 0.7rem 1rem;
+  width: 100%;
+  margin-bottom: 1rem;
+  transition: all 0.3s ease;
+}
+form input:focus, form textarea:focus {
+  outline: none;
+  border-color: #f5a623;
+  background: rgba(255,255,255,0.1);
+}
+
+/* ===== FOOTER ===== */
+footer {
+  font-size: 0.9rem;
+}
+
+/* ===== LIGHTBOX ===== */
+.lightbox {
+  cursor: pointer;
+}
+
+/* ===== AOS ANIMATION OVERRIDES ===== */
+[data-aos] {
+  opacity: 0;
+  transition-property: opacity, transform;
+}
+
+/* ===== WOW.js ===== */
+.wow {
+  visibility: hidden;
+}
+
+/* ===== DISABLE RIGHT CLICK ===== */
+body {
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+  user-select: none;
+}
+body::selection {
+  background: transparent;
+}
+
+/* ===== DARK/LIGHT MODE ===== */
+body.light-mode {
+  background-color: #fefefe;
+  color: #111;
+}
+body.light-mode .btn-gradient {
+  background: linear-gradient(135deg, #00c6ff, #0072ff);
+}
+
+/* ===== RESPONSIVE ===== */
+@media(max-width:768px){
+  .hero h1 { font-size: 2.2rem; }
+  .hero p { font-size: 1rem; }
+}

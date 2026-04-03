@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Salman Scorpio | Portfolio</title>
+
+<!-- BOOTSTRAP 5 -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<!-- FONTS -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<!-- PLUGIN CSS -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"> <!-- WOW.js -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css"> <!-- AOS -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.css"> <!-- Slick Slider -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css"> <!-- Owl Carousel -->
+<link rel="stylesheet" href="plugins/swiper/swiper-bundle.min.css"> <!-- Swiper -->
+<link rel="stylesheet" href="plugins/lightbox/lightbox.css"> <!-- Lightbox -->
+<link rel="stylesheet" href="plugins/datatables/datatables.min.css"> <!-- DataTable -->
+
+<!-- CUSTOM CSS -->
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body class="home">
+
+<!-- PRELOADER -->
+<div id="preloader">Loading...</div>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top bg-dark">
+  <div class="container">
+    <a class="navbar-brand" href="#">Salman Scorpio</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a href="index.html" class="nav-link active">Home</a></li>
+        <li class="nav-item"><a href="about.html" class="nav-link">About</a></li>
+        <li class="nav-item"><a href="services.html" class="nav-link">Services</a></li>
+        <li class="nav-item"><a href="portfolio.html" class="nav-link">Portfolio</a></li>
+        <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO SECTION -->
+<section class="hero text-center parallax">
+  <h1 class="animate__animated animate__fadeInDown wow">Salman Scorpio</h1>
+  <p data-aos="fade-up" data-aos-duration="1500">Creative Full Stack Developer & Designer</p>
+
+  <!-- CURVED TEXT -->
+  <svg width="300" height="80">
+    <defs>
+      <path id="curve" d="M10,40 C150,0 150,80 290,40" />
+    </defs>
+    <text font-size="20" fill="white">
+      <textPath xlink:href="#curve">Welcome to My Portfolio</textPath>
+    </text>
+  </svg>
+
+  <a href="portfolio.html" class="btn-gradient mt-3">View Work</a>
+</section>
+
+<!-- COUNTER SECTION -->
+<section class="container text-center text-white my-5">
+  <div class="row">
+    <div class="col-md-4">
+      <h2 class="counter" data-target="33">0</h2>
+      <p>Projects</p>
+    </div>
+    <div class="col-md-4">
+      <h2 class="counter" data-target="25">0</h2>
+      <p>Clients</p>
+    </div>
+    <div class="col-md-4">
+      <h2 class="counter" data-target="10">0</h2>
+      <p>Years Experience</p>
+    </div>
+  </div>
+</section>
+
+<!-- SLICK SLIDER TESTIMONIALS -->
+<section class="container my-5">
+  <h2 class="text-center text-white mb-3">Testimonials</h2>
+  <div class="slick-slider">
+    <div><div class="testimonial-box">Client 1 Feedback</div></div>
+    <div><div class="testimonial-box">Client 2 Feedback</div></div>
+    <div><div class="testimonial-box">Client 3 Feedback</div></div>
+  </div>
+</section>
+
+<!-- OWL CAROUSEL FEATURED PROJECTS -->
+<section class="container my-5">
+  <h2 class="text-center text-white mb-3">Featured Projects</h2>
+  <div class="owl-carousel">
+    <div class="item"><img src="images/p1.png" class="img-fluid"></div>
+    <div class="item"><img src="images/p2.png" class="img-fluid"></div>
+    <div class="item"><img src="images/p3.png" class="img-fluid"></div>
+  </div>
+</section>
+
+<!-- SWIPER SERVICES SLIDER -->
+<section class="container my-5">
+  <h2 class="text-center text-white mb-3">Services Slider</h2>
+  <div class="swiper">
+    <div class="swiper-wrapper">
+      <div class="swiper-slide text-center">
+        <img src="images/service-1.png" class="img-fluid mb-2">
+        <h5>Web Development</h5>
+      </div>
+      <div class="swiper-slide text-center">
+        <img src="images/service-2.png" class="img-fluid mb-2">
+        <h5>UI Design</h5>
+      </div>
+      <div class="swiper-slide text-center">
+        <img src="images/service-3.png" class="img-fluid mb-2">
+        <h5>SEO Optimization</h5>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PARALLAX SECTION -->
+<section class="parallax" style="height:300px; background-image:url('images/bg-parallax.png');"></section>
+
+<!-- BOOTSTRAP CUSTOM SLIDER -->
+<div id="carouselExample" class="carousel slide my-5">
+  <div class="carousel-inner">
+    <div class="carousel-item active"><img src="images/hero-2.png" class="d-block w-100"></div>
+    <div class="carousel-item"><img src="images/hero-2.png" class="d-block w-100"></div>
+    <div class="carousel-item"><img src="images/hero-3.png" class="d-block w-100"></div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon"></span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
+    <span class="carousel-control-next-icon"></span>
+  </button>
+</div>
+
+<!-- FOOTER -->
+<footer class="text-center py-4 text-white bg-dark">
+  &copy; 2026 Salman Scorpio
+</footer>
+
+<!-- JS -->
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/wow/1.1.2/wow.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"></script>
+<script src="plugins/swiper/swiper-bundle.min.js"></script>
+<script src="plugins/lightbox/lightbox.js"></script>
+<script src="plugins/datatables/datatables.min.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>

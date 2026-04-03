@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Salman Scorpio | Contact</title>
+
+<!-- BOOTSTRAP 5 -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<!-- FONTS -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<!-- PLUGIN CSS -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"> <!-- WOW -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css"> <!-- AOS -->
+<link rel="stylesheet" href="plugins/swiper/swiper-bundle.min.css"> <!-- Swiper -->
+
+<!-- CUSTOM CSS -->
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body class="contact">
+
+<!-- PRELOADER -->
+<div id="preloader">Loading...</div>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-primary fixed-top">
+  <div class="container">
+    <a class="navbar-brand" href="#">Salman Scorpio</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+        <li class="nav-item"><a href="about.html" class="nav-link">About</a></li>
+        <li class="nav-item"><a href="services.html" class="nav-link">Services</a></li>
+        <li class="nav-item"><a href="portfolio.html" class="nav-link">Portfolio</a></li>
+        <li class="nav-item"><a href="contact.html" class="nav-link active">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO SECTION -->
+<section class="hero text-center parallax" style="background-image:url('images/contact-bg.png'); height:60vh;">
+  <h1 class="animate__animated animate__fadeInDown wow">Contact Me</h1>
+  <p data-aos="fade-up" data-aos-duration="1500">Let's create something amazing together!</p>
+</section>
+
+<!-- CONTACT FORM -->
+<section class="container my-5">
+  <h2 class="text-center mb-4">Get in Touch</h2>
+  <form id="contactForm" class="mx-auto" style="max-width:600px;" data-aos="fade-up">
+    <div class="mb-3">
+      <label for="name" class="form-label">Full Name</label>
+      <input type="text" class="form-control" id="name" placeholder="Your Name" required>
+    </div>
+    <div class="mb-3">
+      <label for="email" class="form-label">Email address</label>
+      <input type="email" class="form-control" id="email" placeholder="name@example.com" required>
+    </div>
+    <div class="mb-3">
+      <label for="message" class="form-label">Message</label>
+      <textarea class="form-control" id="message" rows="5" placeholder="Write your message" required></textarea>
+    </div>
+    <button type="submit" class="btn-gradient w-100">Send Message</button>
+  </form>
+</section>
+
+<!-- PARALLAX BANNER -->
+<section class="parallax my-5" style="height:200px; background-image:url('images/bg-parallax.png');"></section>
+
+<!-- FOOTER -->
+<footer class="text-center py-4 text-white bg-primary">
+  &copy; 2026 Salman Scorpio
+</footer>
+
+<!-- JS -->
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/wow/1.1.2/wow.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+<script src="js/script.js"></script>
+<script>
+  // Form Validation & Submission
+  $("#contactForm").on("submit", function(e) {
+    e.preventDefault();
+    let name = $("#name").val().trim();
+    let email = $("#email").val().trim();
+    let message = $("#message").val().trim();
+    if(name && email && message){
+      alert("Thank you, " + name + "! Your message has been sent.");
+      $("#contactForm")[0].reset();
+    } else {
+      alert("Please fill all fields properly!");
+    }
+  });
+</script>
+</body>
+</html>
